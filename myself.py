@@ -203,7 +203,7 @@ def sort_out_cfips_json(test_us_num=0, test_other_num=0):
 if __name__ == "__main__":
     vless_urls = ''
     list_ips = []
-    sort_out_cfips_json()
+    sort_out_cfips_json(500,100)
     try:
         with open('abcd.json', 'r', encoding='utf-8-sig') as file:
             json_data = json.load(file)
